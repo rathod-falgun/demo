@@ -13,3 +13,4 @@ status -> to check the status of the github repos if everything is up do date or
 add --> add a new or changed files in git --> git add filename
 <br>
 
+push --> git push origin main --> origin means the name of the repo in the remote github and the main is the name of the branch 
